@@ -1,0 +1,6 @@
+input[type="text"]{
+    background-color: yellow;
+}
+input[type="button"]{
+    background-color: rgb(105, 180, 227);
+}
