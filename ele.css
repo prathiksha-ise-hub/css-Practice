@@ -1,0 +1,29 @@
+h1::first-line{
+    color:palegoldenrod;
+}
+h2::first-letter{
+    font-size: 70px;
+    font-weight: bold;
+    color:orangered;
+}
+h2::before{
+    content: 'hello';
+}
+h2::After{
+    content: 'world';
+}
+::marker{
+    color:palevioletred;
+}
+::selection{
+    background-color: red;
+    color:yellow;
+}
+input::placeholder{
+    font-size: 10px;
+    color:olive;
+}
+input::file-selector-button{
+    border:1px dotted  red;
+    background-color: aqua;
+}

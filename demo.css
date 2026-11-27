@@ -1,0 +1,24 @@
+p{
+    background-color: pink;
+    border: 1px solid black;
+}
+h1{
+    color:blueviolet
+}
+.demo{
+    background-color: aqua;
+    color:brown
+}
+#prathi{
+    background-color: black;
+    color:red;
+    border: 30px solid chocolate;
+}
+.run{
+    font-size: large;
+    border: papayawhip;
+}
+
+*{
+    background-color: greenyellow;
+}

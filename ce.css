@@ -1,0 +1,23 @@
+p::first-line{
+    color:red;
+    font-weight: bold;
+}
+div::first-letter{
+    color:blue;
+    font-weight: bold;
+}
+P::after{
+    content:"Hello Paragraph";
+    color: pink;
+}
+P::before{
+    content:"Uppitu";
+    color:navy;
+}
+::marker{
+    color:pink;
+}
+::selection{
+    background-color: yellow;
+    color:black
+}

@@ -1,0 +1,22 @@
+p{
+    border-width: 5px;
+    border-style: groove;
+    border-color: brown;
+}
+h1{
+    border: 10px dashed rgb(89, 231, 7);
+    border-radius: 10px;
+    margin-top:20px;
+    margin-right: 80px;
+    margin-bottom: 30px;
+    margin-left: 50p;
+}
+p{
+    margin:20px 30px 40px 50px;
+}
+h2{
+    border-width: 5px;
+    border-style: groove;
+    border-color: brown;
+   margin:10px; 
+}

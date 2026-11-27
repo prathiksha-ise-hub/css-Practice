@@ -1,0 +1,19 @@
+ul{
+    background-color:cyan;
+    padding:15px;
+}
+ul li{
+    background-color:dark rgb(255, 187, 0);
+    color:bisque
+}
+ol{
+    background-color: blueviolet;
+    padding: 20px;;
+}
+ol li{
+    background-color: rgb(245, 41, 41);
+    margin:10px;
+    padding:30px;
+    font-size: 10px;
+    font-family: Verdana;
+}

@@ -1,0 +1,19 @@
+
+button{
+    background-color: pink;
+}
+button:hover{
+    background-color: lightblue;
+}
+input:focus{
+    background-color: red;
+}
+div{
+
+background-color: brown;}
+div:hover{
+    background-color: green;
+}
+section p:first-child{
+    background-color:khaki;
+}

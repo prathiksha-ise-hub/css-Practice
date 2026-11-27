@@ -1,0 +1,30 @@
+h1{
+    color:rgb(255,0,0);
+    /* text-align: center; */
+    direction: rtl;
+    unicode-bidi:bidi-override;
+    text-decoration: line-through;
+}
+div{
+   text-align:center; 
+}
+span{
+    text-decoration: line-through;
+}
+h2{
+    text-transform: uppercase;
+}
+h3{
+    text-transform: lowercase;
+}
+h4{
+    text-indent: 100px;
+    word-spacing: 100px;
+    letter-spacing: 10px;
+    line-height: 50px;
+    
+}
+h5{
+    white-space: nowrap;
+    text-shadow: 2px 2px 2px yellow,0px 2px 2px blue;
+}

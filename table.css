@@ -1,0 +1,27 @@
+table,th,tr,td{
+    border:2px solid black;
+    border-collapse: collapse;
+}
+table{
+    width:1000px;
+    height: 500px;
+} 
+td{
+    text-align: center;
+    font-size: 48px;
+}
+th{
+     font-size: 30px;
+}
+th:hover{
+     background-color: aqua;
+     color: beige;
+}
+
+td:hover{
+     background-color: rgb(7, 209, 38);
+     color: beige;
+}
+.scrolltable{
+    overflow-x: scroll;
+}

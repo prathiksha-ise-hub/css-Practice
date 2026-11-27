@@ -1,0 +1,13 @@
+h1{
+    background-color: bisque;
+    border:10px solid black;
+    color:pink;
+    width:78%;
+    height: 99%;
+    max-width: 400px;
+    width:450;
+
+}
+*{
+    background-color: mediumspringgreen;
+}

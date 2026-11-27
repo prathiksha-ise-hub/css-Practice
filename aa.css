@@ -1,0 +1,6 @@
+body{
+ background-image: url(NUrse.jpg),url(ganesha.jpg);
+ background-repeat: no-repeat,repeat;
+ background-position: right bottom;
+ padding: 20px;
+}

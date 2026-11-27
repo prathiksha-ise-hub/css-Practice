@@ -1,0 +1,24 @@
+div{
+    background-color: red;
+    color:white
+}
+h1{
+    background-color:rgb(200,200,255);
+    color:rgb(255,0,0);
+}
+h2{
+    background-color: rgba(23, 255, 0, 1);
+    color:rgba(255,0,0,1);
+}
+h3{
+    background-color: #ff0000;
+    color:#56ed1a
+}
+h4{
+    background-color: hsl(89, 90%, 49%);
+    color:hsl(0, 79%, 47%)
+}
+p{
+    background-color: hsla(0,100%,50%,0.9);
+    color:hsla(0,100,0,0.9)
+}

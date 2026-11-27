@@ -1,0 +1,9 @@
+p{
+    background-color: brown;
+    display: inline;
+}
+span{
+    background-color: green;
+    background-image: url(leaf.jpg);
+    display: block;
+}

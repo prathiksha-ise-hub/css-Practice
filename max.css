@@ -1,0 +1,13 @@
+p{
+    border: 10px solid black;
+    /* height: 200px; */
+    width: 200px;
+    min-height: 300Px;
+    height:100;
+}
+h1{
+    border: 10px solid black;
+    max-height: 500px;
+    height: 600px;
+    text-decoration: line-through;
+}

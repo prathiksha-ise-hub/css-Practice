@@ -1,0 +1,15 @@
+p{  
+    background-color: brown;
+    display:inline;
+    color:bisque;
+    border:10px solid pink;
+    height: 200px;
+}
+span{
+    background-color: rgb(87, 165, 42);
+    display:inline-block;
+    color:bisque;
+    border :10px dashed magenta;
+    height:200px;
+    display: flex;
+}

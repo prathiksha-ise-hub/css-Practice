@@ -1,0 +1,14 @@
+/* p{
+    position:relative;
+    top: 200px;
+    left: 711px;
+
+} */
+ p{
+    background-color: darkslategray;
+    border: 2px solid black;
+    font-size:18px;
+    color:blanchedalmond;
+    position: absolute;
+    bottom: 0px;
+ }

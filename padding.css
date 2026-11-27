@@ -1,0 +1,27 @@
+p{
+    border: 10px solid;
+    border-color: rgb(242, 82, 19);
+    padding-top: 30px;
+    padding-bottom: 20px;
+    padding-right: 30px;
+    padding-left: 30Px;
+}
+h1{
+    border:10px solid orange;
+   padding:30px 30px 30px 30px; 
+}
+h2{
+    border:8px solid pink;
+    padding:40px 50px 60px
+}
+*{
+    background-color: aqua;
+}
+h3{
+    border: 20px dotted red;
+    padding: 20px 30px;
+}
+h4{
+    border: 30px dashed greenyellow;
+    padding:55px
+}

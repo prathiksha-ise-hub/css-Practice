@@ -1,0 +1,9 @@
+p{
+    color:red;
+    border:20px solid green;
+    margin:20px;
+    display:none;
+}
+h1{
+    visibility: hidden;
+}
